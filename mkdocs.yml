@@ -1,0 +1,15 @@
+site_name: Spacewalks Documentation
+use_directory_urls: false
+theme:
+  name: "material"
+  font: false
+nav:
+  - Home: index.md
+  - Reference: reference.md
+
+plugins:
+  - mkdocstrings
+nav:
+  - Home: index.md
+  - Guides: guides.md
+  - Reference: reference.md
