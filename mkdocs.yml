@@ -9,3 +9,7 @@ nav:
 
 plugins:
   - mkdocstrings
+nav:
+  - Home: index.md
+  - Guides: guides.md
+  - Reference: reference.md
